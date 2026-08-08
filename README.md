@@ -1,5 +1,5 @@
 <div align="center">
-
+<img width="1366" height="768" alt="Screenshot (358)" src="https://github.com/user-attachments/assets/6a4d3786-8fcf-4d17-90c2-18f30d1dfa94" />
 </div>
 
 # FastMCP
