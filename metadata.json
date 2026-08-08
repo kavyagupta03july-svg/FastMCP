@@ -1,0 +1,6 @@
+{
+  "name": "FastMCP Landing Page",
+  "description": "The standard Python framework for Model Context Protocol (MCP). Easily connect your code and data to LLMs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
